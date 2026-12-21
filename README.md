@@ -28,9 +28,3 @@ in the project's shared Google Drive.
 
 Large geospatial datasets and restricted data should not be
 committed to this repository.
-
-## Current status
-
-Repository initialization and preliminary technical planning.
-The team will agree on the analytical methodology, spatial
-framework and development responsibilities.
